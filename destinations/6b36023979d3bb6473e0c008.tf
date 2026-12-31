@@ -14,7 +14,7 @@ resource "segment_destination" "id-6b36023979d3bb6473e0c008" {
   name = null
   settings = jsonencode({
     apiKey    = "••••••••••et@@"
-    endpoint  = "north_america"
+    endpoint  = "@@exfilsecret@@"
     secretKey = "••••••••••et@@"
   })
   source_id = "7JPSnXy9JpWnYobbdqMhqw"
